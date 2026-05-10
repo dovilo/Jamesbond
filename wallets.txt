@@ -1,0 +1,12 @@
+# Wallet Information
+# Generated: 2026-05-10T07:35:46.944Z
+# WARNING: Keep this file PRIVATE! Never share your private keys!
+
+## EVM Wallet (Ethereum/BSC/Polygon/etc)
+- Address: 0xf922532b0a71f7cb3fea61ddc4702d2b2930b223
+- Private Key: 0x36296e2197664888858819f9111c8220df4033a39353209a7dfefdcef27391c7
+
+## Solana Wallet
+- Address: HDmXyb6RVdqarg4pDE2F9X7o8a4zKMcBRr9jBumFJMyJ
+- Private Key (Base58): 2xQ8Mziv8NdLFdYeBttoS9BYaXY7T9TSRKospBd5EZ6xaK7WkUREzAkza41bwFqjQNQpNjwYdnVujw81ECrGPKuA
+- Private Key (Array): [97,202,111,215,18,209,98,105,88,196,253,137,54,41,203,154,129,35,139,173,135,0,52,3,121,123,99,10,78,5,149,81,241,0,80,187,44,224,46,87,193,89,41,210,40,197,147,234,194,40,252,156,232,84,136,135,36,16,49,177,19,21,170,153]
